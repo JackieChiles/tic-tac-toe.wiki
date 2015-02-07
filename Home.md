@@ -15,3 +15,13 @@ Request:
 
 Response:
 * `error`: String containing error message if play is illegal, otherwise `null`
+
+# Client Endpoints
+
+## `play`
+
+Request:
+* `row`: Integer index of the row for the play
+* `col`: Integer index of the column for the play
+* `player`: String `'X'` or `'O'`
+* `win`: Boolean, true if the play was a winning play
