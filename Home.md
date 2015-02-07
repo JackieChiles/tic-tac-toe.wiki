@@ -1,6 +1,6 @@
 # Server Endpoints
 
-## `connection`
+## `join`
 Response:
 * `player`: String `'X'`, `'O'`, or `null` (indicating observer status)
 
