@@ -1,6 +1,16 @@
 # Server Endpoints
 
+## `create`
+
+Sends a request to create a new room and immediately join it.
+
+Response:
+* `room`: Room ID of the new room
+
 ## `join`
+
+Sends a request to join a particular room.
+
 Request:
 * `room`: Room ID to join
 
