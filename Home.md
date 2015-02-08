@@ -1,6 +1,9 @@
 # Server Endpoints
 
 ## `join`
+Request:
+* `room`: Room ID to join
+
 Response:
 * `player`: String `'X'`, `'O'`, or `null` (indicating observer status)
 * `size`: Integer indicating board size
