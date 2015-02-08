@@ -26,10 +26,3 @@ Request:
 * `row`: Integer index of the row for the play
 * `col`: Integer index of the column for the play
 * `player`: String `'X'` or `'O'`
-* `win`: Boolean, true if the play was a winning play
-
-## `catsGame`
-
-Signals the client that the game has ended with no winner.
-
-Request: `null`
