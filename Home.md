@@ -4,6 +4,7 @@
 Response:
 * `player`: String `'X'`, `'O'`, or `null` (indicating observer status)
 * `size`: Integer indicating board size
+* `positions`: Array of arrays, current state of the board
 
 ## `play`
 
